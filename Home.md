@@ -30,13 +30,13 @@ DIV -> DIV 8 4
 
 # OUTPUT (Screen Shots)
 ## 1. Client sends "ADD 3 5", "MIN 2 1", "MUL 1 9", "DIV 8 4" to server
-**Server: **   
+**Server:**   
 ![image](https://github.com/lee-eun-a/Calculator-in-the-Cloud/assets/112801546/b10ecfe3-a4b0-4f9e-ab08-a095a37fbf64)  
 **Client:**   
 ![image](https://github.com/lee-eun-a/Calculator-in-the-Cloud/assets/112801546/6fbe2a59-7bfd-4824-85e7-9bc6105c8455)  
 
 ## 2. Client sends "ADD 3 5 4" to server
-**Server: **  
+**Server:**  
 ![image](https://github.com/lee-eun-a/Calculator-in-the-Cloud/assets/112801546/516c84ba-5f29-49f3-967e-a8303b6ee4f2)  
 **Client:**  
 ![image](https://github.com/lee-eun-a/Calculator-in-the-Cloud/assets/112801546/ed70a65c-fca1-40ce-83cd-4d4474976bc5)  
