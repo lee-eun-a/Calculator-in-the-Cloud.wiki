@@ -13,13 +13,13 @@ WelcomeWelcome to the Calculator-in-the-Cloud wiki!
 ![diagram](https://github.com/lee-eun-a/Calculator-in-the-Cloud/assets/112801546/713f4262-695f-4c77-a3a3-d5031824cddb)  
 
 # PROTOCOL
-** _ADD_ **  
+_**ADD**_  
 The ADD method requests to add two operands  
-** _MIN_ **  
+_**MIN**_   
 The MIN method requests to substract two operands  
-** _MUL_ **  
+_**MUL**_  
 The MUL method requests to multiply two operands  
-** _DIV_ **  
+_**DIV**_  
 The DIV method requests to divide two operands.  
 
 ## PROTOCOL Example
@@ -30,20 +30,20 @@ DIV -> DIV 8 4
 
 # OUTPUT (Screen Shots)
 ## 1. Client sends "ADD 3 5", "MIN 2 1", "MUL 1 9", "DIV 8 4" to server
-** Server: **  
+**Server: **   
 ![image](https://github.com/lee-eun-a/Calculator-in-the-Cloud/assets/112801546/b10ecfe3-a4b0-4f9e-ab08-a095a37fbf64)  
-** Client: **  
+**Client:**   
 ![image](https://github.com/lee-eun-a/Calculator-in-the-Cloud/assets/112801546/6fbe2a59-7bfd-4824-85e7-9bc6105c8455)  
 
 ## 2. Client sends "ADD 3 5 4" to server
-** Server: **  
+**Server: **  
 ![image](https://github.com/lee-eun-a/Calculator-in-the-Cloud/assets/112801546/516c84ba-5f29-49f3-967e-a8303b6ee4f2)  
-** Client: **  
+**Client:**  
 ![image](https://github.com/lee-eun-a/Calculator-in-the-Cloud/assets/112801546/ed70a65c-fca1-40ce-83cd-4d4474976bc5)  
 
 ## 3. Client sends "DIV 10 0" to server
-** Server: **  
+**Server:**  
 ![image](https://github.com/lee-eun-a/Calculator-in-the-Cloud/assets/112801546/4b855788-34f3-40f9-a27f-b9908cf5afb6)  
-** Client: **  
+**Client:**  
 ![image](https://github.com/lee-eun-a/Calculator-in-the-Cloud/assets/112801546/6279c02e-4288-4334-b801-3f1196d76bff)  
 
